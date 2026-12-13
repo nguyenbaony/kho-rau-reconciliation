@@ -1,14 +1,14 @@
 ﻿{
-    "generated_at":  "2026-12-12 11:42:10",
-    "total_records":  11531,
-    "total_qty_transferred":  87748.67,
-    "total_qty_received":  73706.79,
-    "total_qty_diff":  14046.56,
+    "generated_at":  "2026-12-13 12:49:56",
+    "total_records":  12256,
+    "total_qty_transferred":  93865.17,
+    "total_qty_received":  78920.91,
+    "total_qty_diff":  14949.2,
     "financial_summary":  {
-                              "total_natural_loss_vnd":  22448284,
-                              "total_store_penalty_vnd":  77471603,
-                              "total_warehouse_penalty_vnd":  110715823,
-                              "total_undetermined_vnd":  36402975,
-                              "grand_total_penalty_vnd":  188187426
+                              "total_natural_loss_vnd":  24356579,
+                              "total_store_penalty_vnd":  77672431,
+                              "total_warehouse_penalty_vnd":  122544484,
+                              "total_undetermined_vnd":  37470403,
+                              "grand_total_penalty_vnd":  200216915
                           }
 }
